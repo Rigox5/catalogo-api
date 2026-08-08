@@ -1,9 +1,9 @@
 module.exports = {
-    HOST: process.env.DB_HOST,
-    USER: process.env.DB_USER,
-    PASSWORD: process.env.DB_PASSWORD,
-    DB: process.env.DB_NAME,
-    dialect: process.env.DB_DIALECT,
+    HOST: "ep-flat-cell-ayqbhwj3-pooler.c-5.us-east-2.aws.neon.tech",
+    USER: "neondb_owner",
+    PASSWORD: "npg_4dhQmbi0MDxA",
+    DB: "neondb",
+    dialect: "postgres",
 
     dialectOptions: {
         ssl: {
